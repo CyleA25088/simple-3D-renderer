@@ -1,0 +1,8 @@
+| Researching 3D rendering concepts and mathematics | 2 hours |
+| Initial attempts at building the renderer structure | 1 hour 30 minutes |
+| Debugging projection and camera logic | 2 hours |
+| Debugging lighting and shading issues | 1 hour 30 minutes |
+| Debugging face/mesh rendering issues | 1 hour |
+| Prompting AI and iterating on the generated code | 1 hour 30 minutes |
+| Learning and studying the structure and mechanics of the final program | 1 hour 30 minutes |
+| Total | 11 hours |
